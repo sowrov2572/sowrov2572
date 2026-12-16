@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" fill="none">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D0C" />
+      <stop offset="55%" stop-color="#101412" />
+      <stop offset="100%" stop-color="#080A09" />
+    </linearGradient>
+
+    <!-- Lime Glow Radial -->
+    <radialGradient id="limeGlow" cx="78%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#84CC16" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#62B800" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0B0D0C" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Top/Bottom Rim Line Gradient -->
+    <linearGradient id="rimLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#84CC16" stop-opacity="0" />
+      <stop offset="30%" stop-color="#84CC16" stop-opacity="0.8" />
+      <stop offset="70%" stop-color="#62B800" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#84CC16" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Mirror Reflection Gradient -->
+    <linearGradient id="reflectFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#84CC16" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#84CC16" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Subtle Tech Grid Pattern -->
+    <pattern id="techGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#84CC16" stroke-width="0.6" stroke-opacity="0.07" />
+    </pattern>
+
+    <!-- Soft Glow Filter -->
+    <filter id="neonGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .grid-layer {
+      opacity: 0;
+      animation: fadeIn 1.0s ease-out 0.1s forwards;
+    }
+
+    .glow-layer {
+      opacity: 0;
+      animation: fadeIn 1.2s ease-out 0.2s forwards, pulseGlow 4.5s ease-in-out 1.4s infinite;
+    }
+
+    .glass-panel {
+      opacity: 0;
+      animation: fadeIn 1.0s ease-out 0.3s forwards;
+    }
+
+    .scan-beam {
+      opacity: 0;
+      animation: scanSweep 5.5s ease-in-out 0.6s infinite;
+    }
+
+    .name-text {
+      opacity: 0;
+      transform: translateY(14px);
+      animation: slideUpFade 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.35s forwards;
+    }
+
+    .accent-bar {
+      transform-box: fill-box;
+      transform-origin: left center;
+      transform: scaleX(0);
+      opacity: 0;
+      animation: expandBar 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.75s forwards;
+    }
+
+    .role-text {
+      opacity: 0;
+      transform: translateY(10px);
+      animation: slideUpFade 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.95s forwards;
+    }
+
+    .company-text {
+      opacity: 0;
+      transform: translateY(8px);
+      animation: slideUpFade 0.75s cubic-bezier(0.22, 1, 0.36, 1) 1.25s forwards;
+    }
+
+    .live-dot {
+      opacity: 0;
+      animation: fadeIn 0.5s ease-out 1.5s forwards, dotPulse 2.2s ease-in-out 2.0s infinite;
+    }
+
+    .mb-logo-draw {
+      stroke-dasharray: 650;
+      stroke-dashoffset: 650;
+      animation: drawStroke 1.4s cubic-bezier(0.4, 0, 0.2, 1) 0.25s forwards;
+    }
+
+    .mb-logo-float {
+      animation: floatLogo 5s ease-in-out 1.7s infinite;
+    }
+
+    .mb-reflection {
+      opacity: 0;
+      animation: fadeInReflect 1.0s ease-out 1.3s forwards;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInReflect {
+      to { opacity: 0.35; }
+    }
+
+    @keyframes slideUpFade {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes expandBar {
+      to {
+        opacity: 1;
+        transform: scaleX(1);
+      }
+    }
+
+    @keyframes drawStroke {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    @keyframes floatLogo {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+
+    @keyframes scanSweep {
+      0% { transform: translateX(-250px); opacity: 0; }
+      15% { opacity: 0.16; }
+      85% { opacity: 0.16; }
+      100% { transform: translateX(1350px); opacity: 0; }
+    }
+  </style>
+
+  <!-- Base Obsidian Background -->
+  <rect width="1200" height="400" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid -->
+  <rect width="1200" height="400" rx="16" fill="url(#techGrid)" class="grid-layer" />
+
+  <!-- Ambient Lime Glow -->
+  <rect width="1200" height="400" rx="16" fill="url(#limeGlow)" class="glow-layer" />
+
+  <!-- Glassmorphic Corner Accents -->
+  <g class="glass-panel">
+    <path d="M 0 0 L 240 0 L 180 54 L 0 54 Z" fill="#FFFFFF" fill-opacity="0.025" stroke="#84CC16" stroke-opacity="0.18" stroke-width="1" />
+    <path d="M 1200 400 L 920 400 L 980 346 L 1200 346 Z" fill="#FFFFFF" fill-opacity="0.025" stroke="#84CC16" stroke-opacity="0.18" stroke-width="1" />
+    <rect x="0" y="1" width="1200" height="1.5" fill="url(#rimLine)" />
+    <rect x="0" y="397.5" width="1200" height="1.5" fill="url(#rimLine)" />
+  </g>
+
+  <!-- Subtle Scanning Light Beam -->
+  <polygon points="0,0 140,0 40,400 -100,400" fill="#84CC16" class="scan-beam" />
+
+  <!-- Left Typography Block -->
+  <g transform="translate(88, 148)">
+    <!-- Name -->
+    <text x="0" y="0" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="3" class="name-text">
+      SOWROV HOSEN
+    </text>
+
+    <!-- Animated Lime Accent Bar -->
+    <rect x="2" y="20" width="96" height="3.5" rx="2" fill="#84CC16" class="accent-bar" />
+
+    <!-- Roles -->
+    <text x="2" y="56" fill="#84CC16" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="4.5" class="role-text">
+      VISUAL ARTIST  •  CODER  •  DEVELOPER
+    </text>
+
+    <!-- Company & Status -->
+    <g transform="translate(2, 94)">
+      <circle cx="5" cy="-5" r="4.5" fill="#84CC16" class="live-dot" />
+      <text x="18" y="0" fill="#A1A1AA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2.2" class="company-text">
+        FOUNDER &amp; VISUAL DIRECTOR @ MIRRORBOOK
+      </text>
+    </g>
+  </g>
+
+  <!-- Right MirrorBook Geometric "MB" Monogram -->
+  <g transform="translate(845, 78)">
+    <g class="mb-logo-float" filter="url(#neonGlow)">
+      <!-- Outer Book/Mirror Frame M + B -->
+      <path class="mb-logo-draw"
+        d="M 24 28 L 96 68 L 96 178 L 78 168 L 78 88 L 56 122 L 34 88 L 34 156 L 24 150 Z
+           M 104 68 L 176 28 L 176 82 L 154 96 L 178 112 L 178 152 L 104 192 Z
+           M 122 86 L 122 114 L 154 96 L 154 68 Z
+           M 122 132 L 122 164 L 158 144 L 158 116 Z"
+        stroke="#84CC16" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" fill="#84CC16" fill-opacity="0.06" />
+    </g>
+
+    <!-- Subtle Mirror Reflection Below -->
+    <g transform="translate(0, 392) scale(1, -0.55)" class="mb-reflection">
+      <path
+        d="M 24 28 L 96 68 L 96 178 L 78 168 L 78 88 L 56 122 L 34 88 L 34 156 L 24 150 Z
+           M 104 68 L 176 28 L 176 82 L 154 96 L 178 112 L 178 152 L 104 192 Z"
+        stroke="url(#reflectFade)" stroke-width="2.5" stroke-linejoin="round" fill="none" />
+    </g>
+  </g>
+</svg>
