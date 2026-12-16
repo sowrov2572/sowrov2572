@@ -90,8 +90,8 @@
 
   <!-- Left-Aligned Typography -->
   <g transform="translate(72, 164)">
-    <text x="0" y="0" fill="#FFFFFF" font-family="'Montserrat', 'Segoe UI', system-ui, sans-serif" font-size="66" font-weight="900" letter-spacing="-0.5" class="name-text">
-      SowrovHosen
+    <text x="0" y="0" fill="#FFFFFF" font-family="'Montserrat', 'Segoe UI', system-ui, sans-serif" font-size="62" font-weight="900" letter-spacing="-0.5" class="name-text">
+      Sowrov Hosen
     </text>
 
     <text x="2" y="48" fill="#84CC16" font-family="'Poppins', 'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="600" letter-spacing="1.2" class="role-text">
