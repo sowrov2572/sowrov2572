@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/sowrov-hosen-cover-v3.svg" alt="Sowrov Hosen — Visual Artist, Coder & Developer @ MirrorBook" width="100%" />
+  <img src="./assets/sowrov-hosen-cover-v4.svg" alt="Sowrov Hosen — Visual Artist, Coder & Developer @ MirrorBook" width="100%" />
 </p>
 
 <h2 align="center">Sowrov Hosen</h2>
