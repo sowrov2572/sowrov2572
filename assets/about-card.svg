@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 215" width="1200" height="215" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D0C" />
+      <stop offset="100%" stop-color="#111513" />
+    </linearGradient>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#84CC16" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#62B800" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#84CC16" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .card-shell {
+      opacity: 0;
+      transform: translateY(14px);
+      animation: fadeSlide 0.7s cubic-bezier(0.22, 1, 0.36, 1) 1.75s forwards;
+    }
+    .row-1 {
+      opacity: 0;
+      transform: translateX(-12px);
+      animation: slideRight 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.95s forwards;
+    }
+    .row-2 {
+      opacity: 0;
+      transform: translateY(10px);
+      animation: fadeSlide 0.6s cubic-bezier(0.22, 1, 0.36, 1) 2.1s forwards;
+    }
+    .row-3 {
+      opacity: 0;
+      transform: translateY(10px);
+      animation: fadeSlide 0.6s cubic-bezier(0.22, 1, 0.36, 1) 2.25s forwards;
+    }
+    .meta-1 {
+      opacity: 0;
+      transform: translateY(8px);
+      animation: fadeSlide 0.5s ease-out 2.4s forwards;
+    }
+    .meta-2 {
+      opacity: 0;
+      transform: translateY(8px);
+      animation: fadeSlide 0.5s ease-out 2.52s forwards;
+    }
+    .meta-3 {
+      opacity: 0;
+      transform: translateY(8px);
+      animation: fadeSlide 0.5s ease-out 2.64s forwards;
+    }
+    .meta-4 {
+      opacity: 0;
+      transform: translateY(8px);
+      animation: fadeSlide 0.5s ease-out 2.76s forwards;
+    }
+
+    @keyframes fadeSlide {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideRight {
+      to { opacity: 1; transform: translateX(0); }
+    }
+  </style>
+
+  <g class="card-shell">
+    <rect x="1" y="1" width="1198" height="213" rx="14" fill="url(#cardBg)" stroke="#1F2621" stroke-width="1.5" />
+    <rect x="1" y="1" width="1198" height="2" rx="1" fill="url(#topAccent)" />
+
+    <!-- Header -->
+    <g transform="translate(40, 44)" class="row-1">
+      <rect x="0" y="-12" width="4" height="16" rx="2" fill="#84CC16" />
+      <text x="14" y="0" fill="#84CC16" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="800" letter-spacing="2.5">
+        ABOUT
+      </text>
+    </g>
+
+    <!-- Bio -->
+    <text x="40" y="84" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="700" class="row-2">
+      Sowrov Hosen
+      <tspan fill="#A1A1AA" font-weight="400" font-size="17"> — Visual Artist, Coder &amp; Developer based in Bangladesh.</tspan>
+    </text>
+
+    <text x="40" y="114" fill="#D4D4D8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="400" class="row-3">
+      Founder &amp; Visual Director at MirrorBook (Reflecting Creativity), bridging visual storytelling, motion design, and modern software.
+    </text>
+
+    <!-- Metadata Pills -->
+    <g transform="translate(40, 146)">
+      <g class="meta-1">
+        <rect x="0" y="0" width="245" height="38" rx="8" fill="#141916" stroke="#222B24" stroke-width="1" />
+        <text x="16" y="24" fill="#84CC16" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">COMPANY</text>
+        <text x="95" y="24" fill="#F4F4F5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">MirrorBook</text>
+      </g>
+
+      <g transform="translate(263, 0)" class="meta-2">
+        <rect x="0" y="0" width="245" height="38" rx="8" fill="#141916" stroke="#222B24" stroke-width="1" />
+        <text x="16" y="24" fill="#84CC16" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">LOCATION</text>
+        <text x="102" y="24" fill="#F4F4F5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">Bangladesh</text>
+      </g>
+
+      <g transform="translate(526, 0)" class="meta-3">
+        <rect x="0" y="0" width="305" height="38" rx="8" fill="#141916" stroke="#222B24" stroke-width="1" />
+        <text x="16" y="24" fill="#84CC16" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">STUDIO</text>
+        <text x="80" y="24" fill="#F4F4F5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">sowrovhosenstudio.netlify.app</text>
+      </g>
+
+      <g transform="translate(849, 0)" class="meta-4">
+        <rect x="0" y="0" width="271" height="38" rx="8" fill="#141916" stroke="#222B24" stroke-width="1" />
+        <text x="16" y="24" fill="#84CC16" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">EMAIL</text>
+        <text x="72" y="24" fill="#F4F4F5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">mirrorbook.site@gmail.com</text>
+      </g>
+    </g>
+  </g>
+</svg>

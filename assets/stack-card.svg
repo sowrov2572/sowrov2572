@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 195" width="1200" height="195" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D0C" />
+      <stop offset="100%" stop-color="#111513" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .shell { opacity: 0; transform: translateY(14px); animation: up 0.7s cubic-bezier(0.22, 1, 0.36, 1) 2.55s forwards; }
+    .head { opacity: 0; transform: translateX(-12px); animation: right 0.6s ease-out 2.7s forwards; }
+    .col1 { opacity: 0; transform: translateY(10px); animation: up 0.6s ease-out 2.85s forwards; }
+    .col2 { opacity: 0; transform: translateY(10px); animation: up 0.6s ease-out 2.95s forwards; }
+    .t1 { opacity: 0; transform: scale(0.92); animation: pop 0.45s ease-out 3.05s forwards; }
+    .t2 { opacity: 0; transform: scale(0.92); animation: pop 0.45s ease-out 3.12s forwards; }
+    .t3 { opacity: 0; transform: scale(0.92); animation: pop 0.45s ease-out 3.19s forwards; }
+    .t4 { opacity: 0; transform: scale(0.92); animation: pop 0.45s ease-out 3.26s forwards; }
+    .t5 { opacity: 0; transform: scale(0.92); animation: pop 0.45s ease-out 3.33s forwards; }
+    .t6 { opacity: 0; transform: scale(0.92); animation: pop 0.45s ease-out 3.40s forwards; }
+    .t7 { opacity: 0; transform: scale(0.92); animation: pop 0.45s ease-out 3.47s forwards; }
+    .t8 { opacity: 0; transform: scale(0.92); animation: pop 0.45s ease-out 3.54s forwards; }
+    .t9 { opacity: 0; transform: scale(0.92); animation: pop 0.45s ease-out 3.61s forwards; }
+
+    @keyframes up { to { opacity: 1; transform: translateY(0); } }
+    @keyframes right { to { opacity: 1; transform: translateX(0); } }
+    @keyframes pop { to { opacity: 1; transform: scale(1); } }
+  </style>
+
+  <g class="shell">
+    <rect x="1" y="1" width="1198" height="193" rx="14" fill="url(#cardBg)" stroke="#1F2621" stroke-width="1.5" />
+
+    <g transform="translate(40, 42)" class="head">
+      <rect x="0" y="-12" width="4" height="16" rx="2" fill="#84CC16" />
+      <text x="14" y="0" fill="#84CC16" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="800" letter-spacing="2.5">
+        CRAFT &amp; STACK
+      </text>
+    </g>
+
+    <g transform="translate(40, 78)" class="col1">
+      <text x="0" y="0" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">Visual Direction &amp; Motion</text>
+      <text x="0" y="24" fill="#A1A1AA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5">Brand identity, cinematic editing, thumbnails, color grading &amp; motion graphics</text>
+    </g>
+
+    <g transform="translate(620, 78)" class="col2">
+      <text x="0" y="0" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700">Code &amp; Digital Products</text>
+      <text x="0" y="24" fill="#A1A1AA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5">Modern web applications, business software &amp; creative workflow automation</text>
+    </g>
+
+    <!-- Tools Row -->
+    <g transform="translate(40, 130)">
+      <g class="t1"><rect width="124" height="34" rx="7" fill="#141916" stroke="#263028" /><text x="62" y="22" text-anchor="middle" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">Premiere Pro</text></g>
+      <g transform="translate(134, 0)" class="t2"><rect width="124" height="34" rx="7" fill="#141916" stroke="#263028" /><text x="62" y="22" text-anchor="middle" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">After Effects</text></g>
+      <g transform="translate(268, 0)" class="t3"><rect width="112" height="34" rx="7" fill="#141916" stroke="#263028" /><text x="56" y="22" text-anchor="middle" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">Photoshop</text></g>
+      <g transform="translate(390, 0)" class="t4"><rect width="108" height="34" rx="7" fill="#141916" stroke="#263028" /><text x="54" y="22" text-anchor="middle" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">Illustrator</text></g>
+      <g transform="translate(508, 0)" class="t5"><rect width="136" height="34" rx="7" fill="#141916" stroke="#263028" /><text x="68" y="22" text-anchor="middle" fill="#84CC16" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">DaVinci Resolve</text></g>
+      <g transform="translate(654, 0)" class="t6"><rect width="88" height="34" rx="7" fill="#141916" stroke="#263028" /><text x="44" y="22" text-anchor="middle" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">Figma</text></g>
+      <g transform="translate(752, 0)" class="t7"><rect width="114" height="34" rx="7" fill="#141916" stroke="#263028" /><text x="57" y="22" text-anchor="middle" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">TypeScript</text></g>
+      <g transform="translate(876, 0)" class="t8"><rect width="90" height="34" rx="7" fill="#141916" stroke="#263028" /><text x="45" y="22" text-anchor="middle" fill="#E4E4E7" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">React</text></g>
+      <g transform="translate(976, 0)" class="t9"><rect width="102" height="34" rx="7" fill="#141916" stroke="#263028" /><text x="51" y="22" text-anchor="middle" fill="#84CC16" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600">Node.js</text></g>
+    </g>
+  </g>
+</svg>
