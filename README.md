@@ -2,25 +2,53 @@
   <img src="./assets/cover-banner.svg" alt="Sowrov Hosen — Visual Artist, Coder & Developer @ MirrorBook" width="100%" />
 </p>
 
+<h2 align="center">Sowrov Hosen</h2>
 <p align="center">
-  <a href="https://sowrovhosenstudio.netlify.app"><img src="./assets/btn-portfolio.svg" alt="Portfolio — Sowrov Hosen Studio" width="230" /></a>&nbsp;&nbsp;
-  <a href="https://mirrorbook.site/"><img src="./assets/btn-company.svg" alt="MirrorBook Website" width="230" /></a>&nbsp;&nbsp;
-  <a href="https://mirrorbook.site/sowrov-hosen"><img src="./assets/btn-profile.svg" alt="MirrorBook Profile" width="230" /></a>
+  <strong>Visual Artist • Coder • Developer</strong><br/>
+  Founder &amp; Visual Director at <a href="https://mirrorbook.site/"><strong>MirrorBook</strong></a> · Bangladesh
 </p>
 
 <p align="center">
-  <img src="./assets/about-card.svg" alt="About Sowrov Hosen — Visual Artist, Coder & Developer at MirrorBook, Bangladesh" width="100%" />
+  <a href="https://sowrovhosenstudio.netlify.app"><img src="./assets/btn-portfolio.svg" alt="Portfolio — Sowrov Hosen Studio" width="220" /></a>&nbsp;&nbsp;
+  <a href="https://mirrorbook.site/"><img src="./assets/btn-company.svg" alt="MirrorBook Website" width="220" /></a>&nbsp;&nbsp;
+  <a href="https://mirrorbook.site/sowrov-hosen"><img src="./assets/btn-profile.svg" alt="MirrorBook Profile" width="220" /></a>
 </p>
 
-<p align="center">
-  <img src="./assets/stack-card.svg" alt="Craft & Stack — Premiere Pro, After Effects, Photoshop, Illustrator, DaVinci Resolve, Figma, TypeScript, React, Node.js" width="100%" />
+---
+
+### About Me
+
+I am **Sowrov Hosen**, a **Visual Artist, Coder & Developer** based in **Bangladesh**, and the **Founder & Visual Director** at **[MirrorBook](https://mirrorbook.site/)** (*Reflecting Creativity*). I combine visual storytelling, motion design, and modern software development to build digital brands, web platforms, and creative tools.
+
+- **Company:** [MirrorBook](https://mirrorbook.site/)
+- **Portfolio:** [sowrovhosenstudio.netlify.app](https://sowrovhosenstudio.netlify.app) · [mirrorbook.site/sowrov-hosen](https://mirrorbook.site/sowrov-hosen)
+- **Location:** Bangladesh
+- **Email:** [mirrorbook.site@gmail.com](mailto:mirrorbook.site@gmail.com)
+
+---
+
+### Craft & Stack
+
+- **Visual Direction & Motion** — Brand identity, cinematic editing, thumbnails, color grading, and motion graphics
+- **Code & Digital Products** — Modern web applications, business software, and creative workflow automation
+
+<p>
+  <img src="https://img.shields.io/badge/Premiere_Pro-0B0D0C?style=flat-square&logo=adobepremierepro&logoColor=9999FF" alt="Premiere Pro" />
+  <img src="https://img.shields.io/badge/After_Effects-0B0D0C?style=flat-square&logo=adobeaftereffects&logoColor=9999FF" alt="After Effects" />
+  <img src="https://img.shields.io/badge/Photoshop-0B0D0C?style=flat-square&logo=adobephotoshop&logoColor=31A8FF" alt="Photoshop" />
+  <img src="https://img.shields.io/badge/Illustrator-0B0D0C?style=flat-square&logo=adobeillustrator&logoColor=FF9A00" alt="Illustrator" />
+  <img src="https://img.shields.io/badge/DaVinci_Resolve-0B0D0C?style=flat-square&logo=davinciresolve&logoColor=84CC16" alt="DaVinci Resolve" />
+  <img src="https://img.shields.io/badge/Figma-0B0D0C?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" />
+  <img src="https://img.shields.io/badge/TypeScript-0B0D0C?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-0B0D0C?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-0B0D0C?style=flat-square&logo=nodedotjs&logoColor=84CC16" alt="Node.js" />
 </p>
 
-<p align="center">
-  <img src="./assets/connect-header.svg" alt="Connect" width="100%" />
-</p>
+---
 
-<p align="center">
+### Connect
+
+<p>
   <a href="https://www.behance.net/khansaheb13/projects"><img src="./assets/social-behance.svg" alt="Behance" width="128" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/sourov-hosen-82b623241/"><img src="./assets/social-linkedin.svg" alt="LinkedIn" width="128" /></a>&nbsp;
   <a href="https://www.youtube.com/@khan_saheb_editz"><img src="./assets/social-youtube.svg" alt="YouTube" width="128" /></a>&nbsp;
