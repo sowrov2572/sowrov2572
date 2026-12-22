@@ -5,7 +5,7 @@
 <h2 align="center">Sowrov Hosen</h2>
 <p align="center">
   <strong>Visual Artist • Coder • Developer</strong><br/>
-  Founder &amp; Visual Director at <a href="https://mirrorbook.site/"><strong>MirrorBook</strong></a> · Bangladesh
+  Co-founder &amp; Creative Director at <a href="https://mirrorbook.site/"><strong>MirrorBook</strong></a> · Bangladesh
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ### About Me
 
-I am **Sowrov Hosen**, a **Visual Artist, Coder & Developer** based in **Bangladesh**, and the **Founder & Visual Director** at **[MirrorBook](https://mirrorbook.site/)** (*Reflecting Creativity*). I combine visual storytelling, motion design, and modern software development to build digital brands, web platforms, and creative tools.
+I am **Sowrov Hosen**, a **Visual Artist, Coder & Developer** based in **Bangladesh**, and the **Co-founder & Creative Director** at **[MirrorBook](https://mirrorbook.site/)** (*Reflecting Creativity*). As a video editor, graphic designer and motion designer, I combine visual storytelling, motion design, and modern software development to build digital brands, web platforms, and creative tools.
 
 - **Company:** [MirrorBook](https://mirrorbook.site/)
 - **Portfolio:** [sowrovhosenstudio.netlify.app](https://sowrovhosenstudio.netlify.app) · [mirrorbook.site/sowrov-hosen](https://mirrorbook.site/sowrov-hosen)
@@ -50,7 +50,7 @@ I am **Sowrov Hosen**, a **Visual Artist, Coder & Developer** based in **Banglad
 
 <p>
   <a href="https://www.behance.net/khansaheb13/projects"><img src="./assets/social-behance.svg" alt="Behance" width="128" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/sourov-hosen-82b623241/"><img src="./assets/social-linkedin.svg" alt="LinkedIn" width="128" /></a>&nbsp;
+  <a href="https://bd.linkedin.com/in/sowrov-hosen-82b623241"><img src="./assets/social-linkedin.svg" alt="LinkedIn" width="128" /></a>&nbsp;
   <a href="https://www.youtube.com/@khan_saheb_editz"><img src="./assets/social-youtube.svg" alt="YouTube" width="128" /></a>&nbsp;
   <a href="https://www.facebook.com/sowrov.hosen01"><img src="./assets/social-facebook.svg" alt="Facebook" width="128" /></a>&nbsp;
   <a href="https://www.instagram.com/ks_sowrov/"><img src="./assets/social-instagram.svg" alt="Instagram" width="128" /></a>&nbsp;
