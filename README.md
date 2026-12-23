@@ -2,7 +2,7 @@
   <img src="./assets/sowrov-hosen-cover-v4.svg" alt="Sowrov Hosen — Visual Artist, Coder & Developer @ MirrorBook" width="100%" />
 </p>
 
-<h2 align="center">Sowrov Hosen</h2>
+<h2 align="center">Sowrov Hosen (সৌরভ হোসেন)</h2>
 <p align="center">
   <strong>Visual Artist • Coder • Developer</strong><br/>
   Co-founder &amp; Creative Director at <a href="https://mirrorbook.site/"><strong>MirrorBook</strong></a> · Bangladesh
@@ -22,6 +22,7 @@ I am **Sowrov Hosen**, a **Visual Artist, Coder & Developer** based in **Banglad
 
 - **Company:** [MirrorBook](https://mirrorbook.site/)
 - **Portfolio:** [sowrovhosenstudio.netlify.app](https://sowrovhosenstudio.netlify.app) · [mirrorbook.site/sowrov-hosen](https://mirrorbook.site/sowrov-hosen)
+- **Biography:** [Sowrov Hosen — official biography](https://sowrovhosenstudio.netlify.app/biography/)
 - **Location:** Bangladesh
 - **Email:** [mirrorbook.site@gmail.com](mailto:mirrorbook.site@gmail.com)
 
@@ -46,7 +47,9 @@ I am **Sowrov Hosen**, a **Visual Artist, Coder & Developer** based in **Banglad
 
 ---
 
-### Connect
+### Official social profiles
+
+[LinkedIn](https://bd.linkedin.com/in/sowrov-hosen-82b623241) · [Facebook](https://www.facebook.com/sowrov.hosen01) · [Instagram](https://www.instagram.com/ks_sowrov/) · [Behance](https://www.behance.net/khansaheb13) · [YouTube](https://www.youtube.com/@khan_saheb_editz) · [TikTok](https://www.tiktok.com/@khan__saheb)
 
 <p>
   <a href="https://www.behance.net/khansaheb13/projects"><img src="./assets/social-behance.svg" alt="Behance" width="128" /></a>&nbsp;
